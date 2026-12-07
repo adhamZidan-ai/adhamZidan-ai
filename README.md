@@ -33,10 +33,34 @@ I build web and mobile tools for teams that manage customers, memberships, and d
 
 ## 🏢 Selected CyberVerse projects
 
+A selection of products and client projects we’ve developed at CyberVerse Solutions.
+
+### Clubs and education
+
 | Project | What it does |
 | --- | --- |
 | **Cyber Club** | Helps clubs manage membership applications, member and dependent records, renewals, sports operations, and reporting. |
+| **Cyber EDU** | Helps education centers schedule courses, take bookings, track attendance and assessments, and give parents visibility into student progress. |
+| **Cyber Uni (UniHub365)** | Brings university enrollment, student records, course registration, and reporting into one platform for administrators, faculty, and students. |
+| **Dormitory ERP** | Manages student housing applications, room assignments, resident records, and financial reporting for university dormitories. |
+| **IGI / Ashgar Sporting Club Website** | A bilingual site that presents the club’s facilities, sports, and development programs in Arabic and English. |
+
+### Sales and service operations
+
+| Project | What it does |
+| --- | --- |
 | **WorldCRM** | Gives sales teams a workspace to track contacts, follow-ups, and deals, with dashboards for reviewing pipeline and team activity. |
 | **CyberPOS** | A point-of-sale system based on NexoPOS for checkout, inventory management, and sales reporting, with Arabic and right-to-left support. |
+| **Cyber Lawyer** | Helps legal teams organize case records, schedule appointments, and manage case workflows. |
+| **Cyber Salon** | Supports salon discovery and appointment booking, with tools for owners to manage their salon and bookings. |
+| **Cyber Units** | A web app for organizing and managing housing-unit records. |
+| **Call Center SaaS** | A local-first call-center application that helps teams manage customer records and day-to-day operations. |
+
+### ERP, logistics, and field operations
+
+| Project | What it does |
+| --- | --- |
+| **Cyber Odoo Mobile** | A Flutter app that connects to Odoo for mobile CRM, sales, invoicing, deliveries, and returns. |
 | **Cyber Marin Logistics ERP** | Helps logistics teams manage shipments, containers, warehouses, and shipping documentation. |
 | **ROX** | Supports ordering and last-mile delivery with workflows for customers, couriers, and operations teams. |
+| **Cyber Farm** | Helps poultry operations track flocks, egg production, and production batches. |
