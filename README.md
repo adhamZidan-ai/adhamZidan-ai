@@ -105,7 +105,7 @@ A selection of products and client projects we’ve developed at CyberVerse Solu
 | --- | --- |
 | **Cyber Club** | Helps clubs manage membership applications, member and dependent records, renewals, sports operations, and reporting. |
 | **Cyber EDU** | Helps education centers schedule courses, take bookings, track attendance and assessments, and give parents visibility into student progress. |
-| **Cyber Uni (UniHub365)** | Brings university enrollment, student records, course registration, and reporting into one platform for administrators, faculty, and students. |
+| **Cyber Uni** | Brings university enrollment, student records, course registration, and reporting into one platform for administrators, faculty, and students. |
 | **Dormitory ERP** | Manages student housing applications, room assignments, resident records, and financial reporting for university dormitories. |
 | **IGI / Ashgar Sporting Club Website** | A bilingual site that presents the club’s facilities, sports, and development programs in Arabic and English. |
 
