@@ -15,12 +15,60 @@ I build web and mobile tools for teams that manage customers, memberships, and d
 
 ## 🛠️ Tech stack
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="42" height="42" alt="TypeScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" width="42" height="42" alt="JavaScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="42" height="42" alt="Python"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Swift.svg" width="42" height="42" alt="Swift"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg" width="42" height="42" alt="Java"><br>TypeScript · JavaScript · Python · Swift · Java |
-| **Web & mobile** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" width="42" height="42" alt="React"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg" width="42" height="42" alt="Vite"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Flutter-Dark.svg" width="42" height="42" alt="Flutter"><br>React · Vite · React Native · Expo · Flutter |
-| **Backend & data** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NodeJS-Dark.svg" width="42" height="42" alt="Node.js"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="42" height="42" alt="Express"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="42" height="42" alt="PostgreSQL"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Prisma.svg" width="42" height="42" alt="Prisma"><br>Node.js · Express · PostgreSQL · Prisma |
-| **Delivery** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="42" height="42" alt="Git"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg" width="42" height="42" alt="Docker"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg" width="42" height="42" alt="GitHub Actions"><br>Git · Docker · GitHub Actions |
+### Languages
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="42" height="42" alt="TypeScript"><br><sub>TypeScript</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" width="42" height="42" alt="JavaScript"><br><sub>JavaScript</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="42" height="42" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Swift.svg" width="42" height="42" alt="Swift"><br><sub>Swift</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg" width="42" height="42" alt="Java"><br><sub>Java</sub></td>
+  </tr>
+</table>
+
+### Web & mobile
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" width="42" height="42" alt="React"><br><sub>React</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg" width="42" height="42" alt="Vite"><br><sub>Vite</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" width="42" height="42" alt="React Native"><br><sub>React Native</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://avatars.githubusercontent.com/u/12504344?s=96&amp;v=4" width="42" height="42" alt="Expo"><br><sub>Expo</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Flutter-Dark.svg" width="42" height="42" alt="Flutter"><br><sub>Flutter</sub></td>
+  </tr>
+</table>
+
+### Backend
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NodeJS-Dark.svg" width="42" height="42" alt="Node.js"><br><sub>Node.js</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="42" height="42" alt="Express"><br><sub>Express</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Prisma.svg" width="42" height="42" alt="Prisma"><br><sub>Prisma</sub></td>
+  </tr>
+</table>
+
+### Databases
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="42" height="42" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" width="42" height="42" alt="MySQL"><br><sub>MySQL</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MongoDB.svg" width="42" height="42" alt="MongoDB"><br><sub>MongoDB</sub></td>
+  </tr>
+</table>
+
+### DevOps & cloud
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="42" height="42" alt="Git"><br><sub>Git</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg" width="42" height="42" alt="Docker"><br><sub>Docker</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg" width="42" height="42" alt="GitHub Actions"><br><sub>GitHub Actions</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/AWS-Dark.svg" width="42" height="42" alt="AWS"><br><sub>AWS</sub></td>
+  </tr>
+</table>
 
 ## 💻 What I build
 
