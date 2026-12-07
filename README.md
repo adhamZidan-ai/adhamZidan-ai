@@ -1,7 +1,8 @@
 <h1 align="center">Adham Zidan</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer &amp; AI Engineer</strong> · Business software · Workflow automation
+  <strong>Full-Stack Developer &amp; AI Engineer</strong> · Business software · Workflow automation<br>
+  Co-founder of <a href="https://cyber-v.com/">CyberVerse Solutions</a>
 </p>
 
 <p align="center">
@@ -29,3 +30,13 @@ I build web and mobile tools for teams that manage customers, memberships, and d
 - **Mobile apps** with account management, visit history, and in-app support, plus Arabic and English interfaces with right-to-left layouts.
 - **AI assistants** that help staff find information and prepare tasks like membership applications for review before submission.
 - **Integrations and automation** that connect apps to ERP and other business systems and support Excel and CSV workflows with data validation and import history.
+
+## 🏢 Selected CyberVerse projects
+
+| Project | What it does |
+| --- | --- |
+| **Cyber Club** | Helps clubs manage membership applications, member and dependent records, renewals, sports operations, and reporting. |
+| **WorldCRM** | Gives sales teams a workspace to track contacts, follow-ups, and deals, with dashboards for reviewing pipeline and team activity. |
+| **CyberPOS** | A point-of-sale system based on NexoPOS for checkout, inventory management, and sales reporting, with Arabic and right-to-left support. |
+| **Cyber Marin Logistics ERP** | Helps logistics teams manage shipments, containers, warehouses, and shipping documentation. |
+| **ROX** | Supports ordering and last-mile delivery with workflows for customers, couriers, and operations teams. |
