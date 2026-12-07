@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/demartini/demartini/refs/heads/main/.github/media/code.webp" width="640" height="360" alt="Animated coding banner">
+</p>
+
 <h1 align="center">Adham Zidan</h1>
 
 <p align="center">
