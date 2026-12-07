@@ -27,7 +27,3 @@ I build web and mobile tools for teams that manage customers, memberships, and d
 - **CRM workflows** — customer records, follow-ups, dashboards, and data exports.
 - **Mobile experiences** — searchable catalogs and interfaces that help people find what they need.
 - **Integrations** — data imports, exports, and connections between business systems.
-
-## بالعربي
-
-بطوّر تطبيقات ويب وموبايل تساعد فرق العمل في إدارة العملاء والعضويات ومتابعة العمليات اليومية. بشتغل على لوحات الإدارة، وربط الأنظمة، وأتمتة إجراءات العمل، مع دعم الواجهات بالعربي والإنجليزي.
