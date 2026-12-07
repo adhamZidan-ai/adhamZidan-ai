@@ -13,6 +13,22 @@
 
 I build web and mobile tools for teams that manage customers, memberships, and day-to-day operations. I work on both user-facing features and the workflows behind them, including interfaces in Arabic and English.
 
+## 📊 GitHub stats
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=adhamZidan-ai&amp;mode=weekly&amp;theme=dark&amp;background=161B22&amp;border=30363D&amp;ring=F59E0B&amp;fire=F59E0B&amp;currStreakLabel=F59E0B&amp;disable_animations=true&amp;timezone=Africa%2FCairo" width="495" height="195" alt="Adham Zidan’s GitHub contributions, current weekly streak, and longest weekly streak">
+</p>
+
+<p>
+  <a href="https://cyber-v.com/">
+    <img src="https://img.shields.io/badge/CyberVerse%20Solutions-Co--founder-0891b2?style=for-the-badge" alt="Co-founder of CyberVerse Solutions">
+  </a>
+</p>
+
+<p>
+  <img src="https://year-in-progress.vercel.app/year-progress?theme=dark" width="495" alt="Progress through the current year">
+</p>
+
 ## 🛠️ Tech stack
 
 ### Languages
