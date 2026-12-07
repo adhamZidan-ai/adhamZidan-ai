@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Full-Stack Developer &amp; AI Engineer</strong> · <strong>Cybersecurity Specialist</strong><br>
-  Business software · Workflow automation<br>
+  Business software · Workflow automation · Embedded Systems · Hardware Builds &amp; Mods<br>
   Co-founder of <a href="https://cyber-v.com/">CyberVerse Solutions</a>
 </p>
 
