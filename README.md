@@ -42,6 +42,12 @@ I build web and mobile tools for teams that manage customers, memberships, and d
     <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Swift.svg" width="42" height="42" alt="Swift"><br><sub>Swift</sub></td>
     <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg" width="42" height="42" alt="Java"><br><sub>Java</sub></td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Rust.svg" width="42" height="42" alt="Rust"><br><sub>Rust</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" width="42" height="42" alt="Native C"><br><sub>Native C</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="42" height="42" alt="C#"><br><sub>C#</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CPP.svg" width="42" height="42" alt="C++"><br><sub>C++</sub></td>
+  </tr>
 </table>
 
 ### Web & mobile
