@@ -62,6 +62,16 @@ I build web and mobile tools for teams that manage customers, memberships, and d
   </tr>
 </table>
 
+### Platforms
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/android/android-original.svg" width="42" height="42" alt="Android"><br><sub>Android</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Apple-Dark.svg" width="42" height="42" alt="iOS"><br><sub>iOS</sub></td>
+    <td align="center" valign="top" width="88"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Linux-Dark.svg" width="42" height="42" alt="Linux"><br><sub>Linux</sub></td>
+  </tr>
+</table>
+
 ### Backend
 
 <table>
