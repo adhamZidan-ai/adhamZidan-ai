@@ -1,7 +1,8 @@
 <h1 align="center">Adham Zidan</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer &amp; AI Engineer</strong> · Business software · Workflow automation<br>
+  <strong>Full-Stack Developer &amp; AI Engineer</strong> · <strong>Cybersecurity Specialist</strong><br>
+  Business software · Workflow automation<br>
   Co-founder of <a href="https://cyber-v.com/">CyberVerse Solutions</a>
 </p>
 
